@@ -14,5 +14,7 @@ para remover um repositório da pasta clonada sem apagar o projeto:
 ```
 rm -rf .git/
 ```
-logo após este comando, você poderá criar um novo repositório.
-após criar um novo repositório, poderá enviar os arquivos
+após criar um novo repositório, poderá enviar os arquivos:
+```
+git remote add origin https://github.com/danielsilveira-dev/my-studion.git
+```
